@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A basic semantic HTML5 webpage demonstrating accessibility and SEO best practices." />
+  <title>Accessible and SEO-Friendly Webpage</title>
+</head>
+<body>
+
+  <header role="banner">
+    <h1>Welcome to Our Accessible Webpage</h1>
+    <nav role="navigation" aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#main-content">Main Content</a></li>
+        <li><a href="#about-section">About Us</a></li>
+        <li><a href="#contact-section">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <article>
+      <h2>Introduction to Our Website</h2>
+      <p>
+        This webpage demonstrates the use of semantic HTML5 tags to build
+        an accessible and SEO-friendly site layout. We focus on proper
+        heading structure, meaningful landmarks, and descriptive content.
+      </p>
+    </article>
+
+    <section id="about-section" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Us</h2>
+      <p>
+        We are committed to creating web experiences that are accessible to all users,
+        including those using assistive technologies, and optimized for search engines.
+      </p>
+    </section>
+  </main>
+
+  <footer role="contentinfo" id="contact-section">
+    <h2>Contact Us</h2>
+    <address>
+      Email: <a href="mailto:info@example.com">info@example.com</a><br />
+      Phone: <a href="tel:+1234567890">+1 (234) 567-890</a>
+    </address>
+  </footer>
+
+</body>
+</html>
